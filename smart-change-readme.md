@@ -16,7 +16,7 @@
 
 ```bash
 # 1. 下载脚本（替换为实际的下载地址）
-curl -O https://github.com/ljmomo/your-repo/raw/main/templates/quick-start.sh
+curl -O https://github.com/ljmomo/learn-openspec/raw/main/templates/quick-start.sh
 
 # 2. 添加执行权限
 chmod +x quick-start.sh
